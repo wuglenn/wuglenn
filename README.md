@@ -1,9 +1,9 @@
 <strong>
-  hola! I'm Glenn <br>
+  hallo! I'm Glenn <br>
 </strong>
 <br>
 <p>
-  deep learning enjoyer :) <br>i enjoy working on interesting projects, feel free to reach out with ideas. i'm open to collaborating!<br><br>glennwuwu[at]gmail[dot]com
+  deep learning enjoyer :) <br>some people wanna solve problems, others wanna write code<br><br>glennwuwu[at]gmail[dot]com
 </p>
 <details>
   <summary><i>cats!</i></summary>
